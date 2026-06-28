@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "AirwayStrong",
+    "slug": "airwaystrong",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0F172A"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.airwaystrong.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "AirwayStrong uses your front camera to provide real-time form feedback during exercises.",
+        "NSMicrophoneUsageDescription": "AirwayStrong uses the microphone to analyze snoring patterns (optional).",
+        "NSPhotoLibraryAddUsageDescription": "Save your progress charts and share achievements."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0F172A"
+      },
+      "package": "com.airwaystrong.app",
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "VIBRATE",
+        "SCHEDULE_EXACT_ALARM",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow AirwayStrong to access your camera for exercise form coaching."
+        }
+      ],
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Allow AirwayStrong to access your microphone for snoring analysis."
+        }
+      ],
+      "expo-notifications",
+      "react-native-vision-camera"
+    ]
+  }
+}
